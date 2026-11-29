@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v3.2.0-paisaje-y-menu-3D.zip -d source
+          unzip BloonxitoClient-1.21.1-v3.2.1-fix-compilacion.zip -d source
 
       - name: Buscar proyecto
         run: |
