@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v3.0.0-menu-atmosferico.zip -d source
+          unzip BloonxitoClient-1.21.1-v3.1.0-menu-fix-real.zip -d source
 
       - name: Buscar proyecto
         run: |
