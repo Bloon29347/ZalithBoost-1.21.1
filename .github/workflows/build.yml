@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v5.8.0-Nova-UI-source.zip -d source
+          unzip BloonxitoClient-1.21.1-v15.2.0-Fusion-v15.1-v5.6.0-source.zip -d source
 
       - name: Buscar proyecto
         run: |
