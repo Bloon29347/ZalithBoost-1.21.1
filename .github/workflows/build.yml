@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v6.1.0-Performance-Stability-UI-source.zip -d source
+          unzip BloonxitoClient-1.21.1-v6.2.0-Universal-Neon-UI-source.zip -d source
 
       - name: Buscar proyecto
         run: |
