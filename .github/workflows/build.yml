@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v6.5.1-FeatherUI-RealEngine-source.zip -d source
+          unzip BloonxitoClient-1.21.1-v6.6.0.zip -d source
 
       - name: Buscar proyecto
         run: |
@@ -40,7 +40,7 @@ jobs:
           fi
           echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
 
-      - name: Compilar ZalithBoost
+      - name: Compilar BloonxitoClient
         run: cd "$PROJECT_DIR" && gradle build
 
       - name: Guardar JAR compilado
