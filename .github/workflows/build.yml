@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v6.9.3-Menu-Rendering-Fix-source.zip -d source
+          unzip BloonxitoClient-1.21.1-v6.9.4-Compact-Feather-UI-source.zip -d source
 
       - name: Buscar proyecto
         run: |
