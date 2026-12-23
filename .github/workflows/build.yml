@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v8.0.5-DrawEntity-Compile-Fix-source.zip -d source
+          unzip BloonxitoClient-1.21.1-v8.0.6-Cosmetic-Preview-Aura-Repair-source.zip -d source
 
       - name: Buscar proyecto
         run: |
