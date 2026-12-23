@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v8.2.2-Themed-Auras-source.zip -d source
+          unzip BloonxitoClient-1.21.1-v8.2.3-Cosmetic-Motion-360-Preview-source.zip -d source
 
       - name: Buscar proyecto
         run: |
