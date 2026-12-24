@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v8.5.6-Cosmetics-Compile-Fix-source-revised.zip -d source
+          unzip BloonxitoClient-1.21.1-v8.6.0-Lean-Performance-Aura-source.zip -d source
 
       - name: Buscar proyecto
         run: |
