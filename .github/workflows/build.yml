@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v8.4.2-Anime-Accessories-3D-source.zip -d source
+          unzip BloonxitoClient-1.21.1-v8.4.3-Mixin-Packaging-Fix-source.zip -d source
 
       - name: Buscar proyecto
         run: |
