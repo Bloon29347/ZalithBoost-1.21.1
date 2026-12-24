@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v8.5.3-Cosmetic-3D-Fix-source.zip -d source
+          unzip BloonxitoClient-1.21.1-v8.5.4-Mixin-Packaging-Fix-source.zip -d source
 
       - name: Buscar proyecto
         run: |
