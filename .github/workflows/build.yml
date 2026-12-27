@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-1.21.1-v9.4-Performance-HUD-Refinement-source.zip -d source
+          unzip BloonxitoClient-1.21.1-v9.6-Frame-Pacing-Low-Health-Optimization-source.zip -d source
 
       - name: Buscar proyecto
         run: |
