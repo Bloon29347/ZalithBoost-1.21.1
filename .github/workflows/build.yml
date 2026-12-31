@@ -29,7 +29,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip BloonxitoClient-v12.5.0-License-401-Fix.zip -d source
+          unzip BloonxitoClient-v12.6.0-Far-Culling.zip -d source
 
       - name: Buscar proyecto
         run: |
